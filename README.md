@@ -5,13 +5,13 @@ You become one by understanding how data travels.
 
 ## 7 Layers
 
-7. Application - HTTP, DNS, FTP, SSH
-6. Presentation - Encryption, Compression
-5. Session - Manages Connections
-4. Transport - TCP & UDP
-3. Network - Routing & IP
-2. Data Link - MAC & Switches
-1. Physical - Cables & Bits
+Layer 7 - Application - HTTP, DNS, FTP, SSH
+Layer 6 - Presentation - Encryption, Compression
+Layer 5 - Session - Manages Connections
+Layer 4 - Transport - TCP & UDP
+Layer 3 - Network - Routing & IP
+Layer 2 - Data Link - MAC & Switches
+Layer 1 - Physical - Cables & Bits
 
 ## Memory Trick
 All People Seem To Need Data Processing
